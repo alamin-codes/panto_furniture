@@ -1,0 +1,335 @@
+<!doctype html>
+<html>
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Panto Furniture</title>
+    <link rel="shortcut icon" href="./images/Ellipse 1131.png" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+</head>
+
+<body>
+    <header id="header" class="bg-[url('./images/hero.jpg')] bg-cover bg-center h-[calc(100vh)] py-7 px-18">
+        <nav class="flex justify-between h-20 text-white">
+
+            <!-- logo -->
+            <div class="header_logo">Panto</div>
+
+            <!-- Menu -->
+            <div id="menu"
+                class="scale-0 opacity-0 origin-center md:scale-100 md:opacity-100 md:flex flex-col md:flex-row gap-30 md:gap-20 px-18 py-3 md:p-0 absolute md:static top-20 left-0 w-full md:w-auto bg-[#000000cc] md:bg-transparent transform transition-all duration-500 ease-in-out pointer-events-none md:pointer-events-auto">
+                <a class="block text-white" href="#">Furniture</a>
+                <a class="block text-white" href="#">Shop</a>
+                <a class="block text-white" href="#">About Us</a>
+                <a class="block text-white" href="#">Contact</a>
+            </div>
+            
+            <!-- Cart_icon -->
+            <div class="header_icon"><i class="fa-solid fa-bag-shopping"></i></div>
+
+            <!-- Manu_icon (Hamburger) -->
+            <button id="menu_btn" class="md:hidden text-2xl flex items-start focus:outline-none">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+        </nav>
+
+        <!-- Hero_content -->
+        <div class="hero text-center">
+            <h1 class="text-4xl text-white font-bold tracking-wide"  style="word-spacing: 10px;">Make Your Interior More <br> Minimalistic & Modern</h1>
+            <p class="text-gray-400 py-6">Turn your room with panto into a lot more minimalist <br>and modern with ease
+                and speed</p>
+            <form action="#">
+                <div class="text-white border inline-block p-2 rounded-4xl px-3 bg-[#333]">
+                    <input class="focus:outline-none ps-4 text-xl" type="search" placeholder="Search furniture">
+                    <button type="submit" class="w-10 h-10 rounded-full bg-amber-600"><i
+                            class="fa-solid fa-magnifying-glass "></i></button>
+                </div>
+            </form>
+        </div>
+    </header>
+
+    <main>
+        <!-- Why_section -->
+        <secttion class="why flex px-18 py-25 gap-13 flex-col md:flex-row">
+            <div class="col w-[35%] items-center flex">
+                <h2 class="text-2xl font-bold">Why <br>Choosing Us</h2>
+            </div>
+            <div class="col">
+                <h3 class=" font-semibold text-xl ">Luxury facilities</h3>
+                <p class="py-4 text-lg text-gray-700">The advantage of hiring a workspace with us is that givees you
+                    comfortable
+                    service and all-around facilities.</p>
+                <button class="why_btn text-amber-600 text-lg">More Info <span>&#8594;</span></button>
+            </div>
+            <div class="col">
+                <h3 class=" font-semibold text-xl ">Affordable Price</h3>
+                <p class="py-4 text-lg text-gray-700">You can get aworkspace of the highest quality at an affordable
+                    price and still enjoy the
+                    facilities that are only here.</p>
+                <button class="why_btn text-amber-600 text-lg">More Info <span>&#8594;</span></button>
+            </div>
+            <div class="col">
+                <h3 class=" font-semibold text-xl ">Many Choices</h3>
+                <p class="py-4 text-lg text-gray-700">We pravide many unique work space choices so that you can choose
+                    the workspace your
+                    liking.</p>
+                <button class="why_btn text-amber-600 text-lg">More Info <span>&#8594;</span></button>
+            </div>
+        </secttion>
+
+        <!-- Best_products_section -->
+        <section class="best_products bg-gray-100 px-18 py-25 w-full flex justify-center flex-col">
+            <h2 class="text-center text-4xl font-bold">Best Selling Product</h2>
+            <div
+                class="p_category text-center bg-gray-200 w-80 m-auto flex justify-between mt-8 py-2 rounded-full px-2">
+                <span class="bg-white py-1.5 px-4 rounded-full">Chair</span>
+                <span class="py-1.5 px-4">Bads</span>
+                <span class="py-1.5 px-4">Sofa</span>
+                <span class="py-1.5 px-4">Lamp</span>
+            </div>
+            <!-- Slideshow container -->
+            <div
+                class="slideshow-container w-full m-auto flex flex-col md:flex-row justify-center gap-20 items-center pt-25">
+
+                <div class="mySlides fade w-[80%] md:w-[20%] ">
+                    <img class="max-w-[70%]" src="./images/chair (3).png" alt="chair">
+                    <div class="slideConten bg-white w-[80%] p-3 rounded-br-xl rounded-bl-xl">
+                        <div class="p_category text-gray-700">Chair</div>
+                        <div class="p_name text-gray-900 font-bold">Sakarias Armchair</div>
+                        <div class="p_review">
+                            <span class="text-amber-600">&#9733;</span>
+                            <span class="text-amber-600">&#9733;</span>
+                            <span class="text-amber-600">&#9733;</span>
+                            <span class="text-amber-600">&#9733;</span>
+                            <span class="text-amber-600">&#9733;</span>
+                        </div>
+                        <div class="p_price pt-5 flex justify-between items-center">
+                            <strong>$392</strong>
+                            <strong
+                                class="w-10 h-10 text-white bg-gray-900 flex justify-center rounded-full text-3xl">&plus;</strong>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mySlides fade w-[80%] md:w-[20%]">
+                    <img class="max-w-[70%]" src="./images/chair (2).png" alt="chair">
+                    <div class="slideConten bg-white w-[80%] p-3 rounded-br-xl rounded-bl-xl">
+                        <div class="p_category text-gray-700">Chair</div>
+                        <div class="p_name text-gray-900 font-bold">Baltsar Chair</div>
+                        <div class="p_review">
+                            <span class="text-amber-600">&#9733;</span>
+                            <span class="text-amber-600">&#9733;</span>
+                            <span class="text-amber-600">&#9733;</span>
+                            <span class="text-amber-600">&#9733;</span>
+                            <span class="text-amber-600">&#9733;</span>
+                        </div>
+                        <div class="p_price pt-5 flex justify-between items-center">
+                            <strong>$299</strong>
+                            <strong
+                                class="w-10 h-10 text-white bg-gray-900 flex justify-center rounded-full text-3xl">&plus;</strong>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mySlides fade w-[80%] md:w-[20%]">
+                    <img class="max-w-[70%]" src="./images/chair (3).png" alt="chair">
+                    <div class="slideConten bg-white w-[80%] p-3 rounded-br-xl rounded-bl-xl">
+                        <div class="p_category text-gray-700">Chair</div>
+                        <div class="p_name text-gray-900 font-bold">Anjay Chair</div>
+                        <div class="p_review">
+                            <span class="text-amber-600">&#9733;</span>
+                            <span class="text-amber-600">&#9733;</span>
+                            <span class="text-amber-600">&#9733;</span>
+                            <span class="text-amber-600">&#9733;</span>
+                            <span class="text-amber-600">&#9733;</span>
+                        </div>
+                        <div class="p_price pt-5 flex justify-between items-center">
+                            <strong>$519</strong>
+                            <strong
+                                class="w-10 h-10 text-white bg-gray-900 flex justify-center rounded-full text-3xl">&plus;</strong>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mySlides fade w-[80%] md:w-[20%]">
+                    <img class="max-w-[70%]" src="./images/chair (1).png" alt="chair">
+                    <div class="slideConten bg-white w-[80%] p-3 rounded-br-xl rounded-bl-xl">
+                        <div class="p_category text-gray-700">Chair</div>
+                        <div class="p_name text-gray-900 font-bold">Nyantuy Chair</div>
+                        <div class="p_review">
+                            <span class="text-amber-600">&#9733;</span>
+                            <span class="text-amber-600">&#9733;</span>
+                            <span class="text-amber-600">&#9733;</span>
+                            <span class="text-amber-600">&#9733;</span>
+                            <span class="text-amber-600">&#9733;</span>
+                        </div>
+                        <div class="p_price pt-5 flex justify-between items-center">
+                            <strong>$921</strong>
+                            <strong
+                                class="w-10 h-10 text-white bg-gray-900 flex justify-center rounded-full text-3xl">&plus;</strong>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Next and previous buttons -->
+                <!-- <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+                <a class="next" onclick="plusSlides(1)">&#10095;</a> -->
+            </div>
+        </section>
+
+        <!-- Experiences_secton -->
+        <section class="experiences flex px-18 py-25 content-between gap-25 flex-col justify-center md:flex-row">
+            <div class="exp_img w-[100%] md:w-[50%]">
+                <figure>
+                    <img src="./images/Rectangle 1446.png" alt="">
+                </figure>
+            </div>
+            <div class="exp_content w-[100%] md:w-[50%]">
+                <h3 class="text-amber-500 font-semibold ">EXPERIENCES</h3>
+                <h2 class="font-bold text-3xl py-3">We Provide You The <br>Best Experience</h2>
+                <p class="w-[80%] pb-8 leading-7">You don't have to worry about the result because all of these
+                    interiors are made by people who are
+                    professionals in their fields with an elegant and lucurious style and with premium quality materials
+                </p>
+                <button class="why_btn text-amber-600 text-lg">More Info <span>&#8594;</span></button>
+            </div>
+        </section>
+
+        <!-- Materials_section -->
+        <section class="materials px-18 py-25 flex items-center flex-col md:flex-row">
+            <div class="materials_content w-[90%] md:w-[50%] ">
+                <h3 class="text-amber-500 font-semibold ">MATERIALS</h3>
+                <h2 class="font-bold text-3xl py-3">Very Serious <br>Materials For Making <br>Furniture</h2>
+                <p class="w-[80%] pb-8 leading-7">Because panto was very serious about designing furniture for our
+                    environment, using a very expensive and famous capital but at a relatively low price
+                </p>
+                <button class="why_btn text-amber-600 text-lg">More Info <span>&#8594;</span></button>
+            </div>
+            <div class="materials_img flex w-[100%] md:w-[50%]">
+                <div class="flex flex-col items-center  gap-3">
+                    <img class="w-[80%]" src="./images/Rectangle 1450.png" alt="">
+                    <img class="w-[80%] h-[55%]" src="./images/Rectangle 14500.png" alt="">
+                </div>
+                <div class="flex items-end">
+                    <img class="h-[80%]" src="./images/Rectangle 1446 (1).png" alt="">
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials_section -->
+        <section class="testimonials px-18 py-25">
+            <h3 class="text-center text-amber-500 font-semibold ">TESTIMONIALS</h3>
+            <h2 class="text-center font-bold text-3xl pt-3 pb-10">Our Client Reviews</h2>
+            <div class="clients flex flex-col md:flex-row justify-center items-center gap-10 w-full mx-auto">
+
+
+
+                <div
+                    class="client h-120 rounded-2xl w-[50%] md:w-[30%] bg-[url('./images/unsplash_01.png')] bg-center flex items-end">
+                    <div class="client_mess rounded-2xl relative bg-gray-200 w-[90%] mx-auto mb-4">
+                        <div
+                            class="text-center m-auto w-17 h-17 bg-gray-200 relative bottom-8 flex items-center rounded-full">
+                            <img class="clinet_img m-auto" src="./images/Ellipse 1131.png" alt="">
+                        </div>
+                        <h4 class="text-center font-bold text-xl relative bottom-6">Bang Upin</h4>
+                        <p class="text-center text-gray-700 font-semibold relative bottom-5">Pedagang Asongan</p>
+                        <p class="text-center">"terimakasih banyak, kini ruanganku menjadi lebih mewah dan terlihat
+                            mahal"</p>
+                        <div class="c_review text-center pb-3 pt-5">
+                            <span class="text-amber-600">&#9733;</span>
+                            <span class="text-amber-600">&#9733;</span>
+                            <span class="text-amber-600">&#9733;</span>
+                            <span class="text-amber-600">&#9733;</span>
+                            <span class="text-amber-600">&#9733;</span>
+                        </div>
+                    </div>
+                </div>
+                <div
+                    class="client h-120 rounded-2xl w-[50%] md:w-[30%] bg-[url('./images/unsplash_02.png')] bg-center flex items-end">
+                    <div class="client_mess rounded-2xl relative bg-gray-200 w-[90%] mx-auto mb-4">
+                        <div
+                            class="text-center m-auto w-17 h-17 bg-gray-200 relative bottom-8 flex items-center rounded-full">
+                            <img class="clinet_img m-auto" src="./images/Ellipse 1131 (1).png" alt="">
+                        </div>
+                        <h4 class="text-center font-bold text-xl relative bottom-6">Ibuk Sukijan</h4>
+                        <p class="text-center text-gray-700 font-semibold relative bottom-5">Ibu Rumah Tangga</p>
+                        <p class="text-center">"Makasih Panto, aku sekarang berasa tinggal di barang-barang yang
+                            terlihat mewah"</p>
+                        <div class="c_review text-center pb-3 pt-5">
+                            <span class="text-amber-600">&#9733;</span>
+                            <span class="text-amber-600">&#9733;</span>
+                            <span class="text-amber-600">&#9733;</span>
+                            <span class="text-amber-600">&#9733;</span>
+                            <span class="text-amber-600">&#9733;</span>
+                        </div>
+                    </div>
+                </div>
+                <div
+                    class="client h-120 rounded-2xl w-[50%] md:w-[30%] bg-[url('./images/unsplash_03.png')] bg-center flex items-end">
+                    <div class="client_mess rounded-2xl relative bg-gray-200 w-[90%] mx-auto mb-4">
+                        <div
+                            class="text-center m-auto w-17 h-17 bg-gray-200 relative bottom-8 flex items-center rounded-full">
+                            <img class="clinet_img m-auto" src="./images/Ellipse 1131 (2).png" alt="">
+                        </div>
+                        <h4 class="text-center font-bold text-xl relative bottom-6">Mpok Ina</h4>
+                        <p class="text-center text-gray-700 font-semibold relative bottom-5">Karyawan Swasta</p>
+                        <p class="text-center">"Sangat terijangkau untuk kantong saya yang tidak terlalu banyak"</p>
+                        <div class="c_review text-center pb-3 pt-5">
+                            <span class="text-amber-600">&#9733;</span>
+                            <span class="text-amber-600">&#9733;</span>
+                            <span class="text-amber-600">&#9733;</span>
+                            <span class="text-amber-600">&#9733;</span>
+                            <span class="text-amber-600">&#9733;</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer_section -->
+    <footer class="footer px-18 pt-25 bg-gray-100">
+        <div class="t-footer flex flex-col md:flex-row flex-wrap gap-8 px-6 py-10 ">
+            <div class="f-col flex-3">
+                <h2 class="font-bold text-2xl pb-6">Panto</h2>
+                <p class="max-w-[75%]">The advantage of hiring a workpace with us is that givees you comfortable sevice
+                    and all-around facilities.</p>
+            </div>
+            <div class="f-col flex-2 flex flex-col gap-4">
+                <h3 class="text-amber-600">Services</h3>
+                <div><a href="#">Email Marketing</a></div>
+                <div><a href="#">Campaigns</a></div>
+                <div><a href="#">Branding</a></div>
+            </div>
+            <div class="f-col flex-2 flex flex-col gap-4">
+                <h3 class="text-amber-600">Furniture</h3>
+                <div><a href="#">Beds</a></div>
+                <div><a href="#">Chair</a></div>
+                <div><a href="#">All</a></div>
+            </div>
+            <div class="f-col flex-2 flex flex-col gap-4">
+                <h3 class="text-amber-600">Follow Us</h3>
+                <div><a href="#"><span class="me-2"><i class="fa-brands fa-facebook-f"></i></span>Facebook</a></div>
+                <div><a href="#"><span class="me-2"><i class="fa-brands fa-twitter"></i></span>Twitter</a></div>
+                <div><a href="#"><span class="me-2"><i class="fa-brands fa-instagram"></i></span>Instagram</a></div>
+            </div>
+        </div>
+        <div class="b-footer py-15 flex flex-col md:flex-row gap-2">
+            <p class="flex-10">Copyright &copy; 2025</p>
+            <div class="flex-2"><a href="#">Terms & Conditions</a></div>
+            <div class="flex-3"><a href="#">Privacy Policy</a></div>
+        </div>
+    </footer>
+    <!-- End -->
+</body>
+
+</html>
